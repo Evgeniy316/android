@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Wordle Clone</string>
+    <string name="check_word">Check</string>
+    <string name="reset_game">New Game</string>
+    <string name="game_over_win">You Won!</string>
+    <string name="game_over_loss">Game Over. Word was: %s</string>
+    <string name="error_word_short">Word is too short!</string>
+    <string name="attempts">Attempts: %d/6</string>
+    <string name="history_title">Game History</string>
+    <string name="stat_win">Win</string>
+    <string name="stat_loss">Loss</string>
+</resources>

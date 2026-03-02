@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Wordle Клон</string>
+    <string name="check_word">Проверить</string>
+    <string name="reset_game">Новая игра</string>
+    <string name="game_over_win">Вы победили!</string>
+    <string name="game_over_loss">Вы проиграли. Слово: %s</string>
+    <string name="error_word_short">Слово слишком короткое!</string>
+    <string name="attempts">Попытки: %d/6</string>
+    <string name="history_title">История игр</string>
+    <string name="stat_win">Победа</string>
+    <string name="stat_loss">Поражение</string>
+</resources>
